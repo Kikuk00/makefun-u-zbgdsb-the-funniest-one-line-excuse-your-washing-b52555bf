@@ -1,3 +1,7 @@
+"""Washing machine's first-person excuse (gate: one line, <=160 chars).
+The grudge is specific: left argyle sock, Tuesday 6 a.m. load, wet towels,
+slammed door, and the insult to its 1,200-rpm spin cycle as the punchline.
+"""
 import os
 from pathlib import Path
 
